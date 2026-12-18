@@ -40,11 +40,13 @@ This independent project is not affiliated with FC Bayern München AG.
 
 ### [MCPX – PR #276](https://github.com/rohitgollarahalli/mcpx/pull/276)
 
-Merged external contribution:
+**Merged upstream contribution · MCPX015 (Medium severity)**
+
+Added a dedicated security finding for remote, non-loopback HTTP URLs used as OpenAPI specification sources (`openapi.spec`).
+
+The finding is assessed independently of backend HTTP transport findings, preserving their separate severity classification.
 
 **MCPX015: Detect insecure remote HTTP URLs in OpenAPI specifications.**
-
-The contribution adds a distinct security finding for insecure remote OpenAPI specification URLs while keeping the severity of backend HTTP findings separate.
 
 ## 🧭 Areas of Interest
 
@@ -60,10 +62,10 @@ The contribution adds a distinct security finding for insecure remote OpenAPI sp
 
 - M.Sc. in Automation Engineering
 - Certified AI Manager – DFW Akademie (2026)
-- [Google AI Professional Certificate (2026) – Verify Certificate](https://coursera.org/verify/professional-cert/5H9SM17WB1GA)
+- [Google AI Professional Certificate (2026)
 - 15+ years of enterprise IT and software engineering experience
 
-**[LinkedIn – Professional Portfolio & Certifications](https://www.linkedin.com/in/m-sc-veselin-takev-30a84741/details/certifications/)**
+**[LinkedIn – Certifications](https://www.linkedin.com/in/m-sc-veselin-takev-30a84741/details/certifications/)**
 
 ## 🤝 Collaboration
 
