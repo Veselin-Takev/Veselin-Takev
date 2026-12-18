@@ -46,8 +46,6 @@ Added a dedicated security finding for remote, non-loopback HTTP URLs used as Op
 
 The finding is assessed independently of backend HTTP transport findings, preserving their separate severity classification.
 
-**MCPX015: Detect insecure remote HTTP URLs in OpenAPI specifications.**
-
 ## 🧭 Areas of Interest
 
 - AI engineering and application architecture
@@ -58,14 +56,14 @@ The finding is assessed independently of backend HTTP transport findings, preser
 - Automated testing and software quality
 - Open-source sustainability and governance
 
-## 🎓 Credentials & Professional Background
+## 🎓 Professional Background
 
 - M.Sc. in Automation Engineering
 - Certified AI Manager – DFW Akademie (2026)
-- [Google AI Professional Certificate (2026)
+- Google AI Professional Certificate (2026)
 - 15+ years of enterprise IT and software engineering experience
 
-**[LinkedIn – Certifications](https://www.linkedin.com/in/m-sc-veselin-takev-30a84741/details/certifications/)**
+**[LinkedIn – Professional Portfolio & Certifications](https://www.linkedin.com/in/m-sc-veselin-takev-30a84741/details/certifications/)**
 
 ## 🤝 Collaboration
 
